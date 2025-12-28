@@ -5,3 +5,4 @@
 5/git commit -m "Initial commit"
 6/git remote add origin git@github.com:alpatzo/django_formation.git
 7/git branch -M main
+/git pull origin main --no-ff #no fast-forward 'pas Fusion rapide'
